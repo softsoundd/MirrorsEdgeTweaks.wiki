@@ -1,7 +1,7 @@
 # Game Tweaks tab
 
 ## Developer Console
-You can install the native Unreal Engine 3 developer console to execute existing commands and custom commands from the [Tweaks Scripts](wiki#tweaks-scripts) classes.
+You can install the native Unreal Engine 3 developer console to execute existing commands and custom commands from the [Tweaks Scripts](#tweaks-scripts) classes.
 
 > [!NOTE]
 > Unreal Engine 3 only supports the US keyboard layout, so keys such as tilde may be interpreted by a different key if you’re using another layout. Some common region mappings:
