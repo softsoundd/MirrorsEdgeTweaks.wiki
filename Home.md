@@ -1,7 +1,7 @@
 # Game Tweaks tab
 
 ## Developer Console
-You can install the native Unreal Engine 3 developer console to execute existing commands and custom commands from the Tweaks Scripts classes.
+You can install the native Unreal Engine 3 developer console to execute existing commands and custom commands from the [Tweaks Scripts](wiki#tweaks-scripts) classes.
 
 > [!NOTE]
 > Unreal Engine 3 only supports the US keyboard layout, so keys such as tilde may be interpreted by a different key if you’re using another layout. Some common region mappings:
@@ -22,7 +22,7 @@ You can install the native Unreal Engine 3 developer console to execute existing
 > - Commands are not case-sensitive.
 
 ## Tweaks Scripts
-Tweaks Scripts is a custom UnrealScript package that adds an assortment of additional gameplay features, including Softimer (native in-game timer for speedrunners), cheats and trainer functionality, save file editing, and more. It is highly recommended to install the developer console to access the full range of features of Tweaks Scripts.
+Tweaks Scripts is a custom UnrealScript package that adds an assortment of additional gameplay features, including Softimer (native in-game timer for speedrunners), cheats and trainer functionality, save file editing, and more. It is highly recommended to install the [developer console](wiki#developer-console) to access the full range of features of Tweaks Scripts.
 
 * **Softimer** - Activate with the console command `exec speedrun` (or deactivate with `exec speedrunoff`), or toggle it via the 'Tweaks Scripts UI' mod.
 
