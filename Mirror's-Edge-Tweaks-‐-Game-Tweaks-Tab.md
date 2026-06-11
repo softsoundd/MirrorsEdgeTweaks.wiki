@@ -1,6 +1,4 @@
-# Game Tweaks tab
-
-## Developer Console
+# Developer Console
 You can install the native Unreal Engine 3 developer console to execute existing commands and custom commands from the [Tweaks Scripts](#tweaks-scripts) classes.
 
 > [!NOTE]
@@ -21,7 +19,7 @@ You can install the native Unreal Engine 3 developer console to execute existing
 > - Commands can be set to keybinds with `setbind <key> <command>`, e.g. `setbind n load elevatorbounce` (not permanent, only for the active game session).
 > - Commands are not case-sensitive.
 
-## Tweaks Scripts
+# Tweaks Scripts
 Tweaks Scripts is a custom UnrealScript package that adds an assortment of additional gameplay features, including Softimer (native in-game timer for speedrunners), cheats and trainer functionality, save file editing, and more. It is highly recommended to install the [developer console](#developer-console) to access the full range of features of Tweaks Scripts.
 
 * **Softimer** - Activate with the console command `exec speedrun` (or deactivate with `exec speedrunoff`), or toggle it via the 'Tweaks Scripts UI' mod.
@@ -32,11 +30,11 @@ Tweaks Scripts is a custom UnrealScript package that adds an assortment of addit
 
 * **Save File Editor** - Edit save progress (also requires the 'Tweaks Scripts UI' mod to be installed).
 
-### Softimer Commands
+## Softimer Commands
 > [!NOTE]
 > These commands work as long as Softimer is enabled. Softimer can be toggled via the on/off buttons in the Tweaks Scripts UI, or by entering `exec speedrun`/`exec speedrunoff` in the console. 
 
-#### HUD Settings
+### HUD Settings
 
 | Command | Description |
 | --- | --- |
@@ -53,7 +51,7 @@ Tweaks Scripts is a custom UnrealScript package that adds an assortment of addit
 > [!NOTE]
 > If both splits options are enabled, they will be cycled between each other every 5 seconds.
 
-#### Speedrun Modes / Categories
+### Speedrun Modes / Categories
 
 | Command | Description |
 | --- | --- |
@@ -63,7 +61,7 @@ Tweaks Scripts is a custom UnrealScript package that adds an assortment of addit
 | `ModeAllAchievements` | Switches/toggles All Achievements mode. |
 | `ModeAllMoveStates` | Switches/toggles All Move States mode. |
 
-#### Speedrun Modifiers
+### Speedrun Modifiers
 
 These are gameplay modifiers that can also be used in conjuction with any of the above category modes.
 
@@ -73,7 +71,7 @@ These are gameplay modifiers that can also be used in conjuction with any of the
 | `ModeSourceMovement` | Toggles Source Movement mode. |
 | `ModeMirroredEdge` | Toggles Mirrored Edge mode (Tweaks Scripts UI required). |
 
-#### Tools and Extras
+### Tools and Extras
 
 | Command | Description |
 | --- | --- |
@@ -83,7 +81,7 @@ These are gameplay modifiers that can also be used in conjuction with any of the
 | `ToggleBeamerTool` | Toggles the auto beamer helper - note the HUD will show you're using it! |
 | `LastJumpLocation <Z value>` | Sets the Z value (in metres) used for last jump/fling experiments. |
 
-#### Load Commands
+### Load Commands
 
 | Command | Description |
 | --- | --- |
@@ -119,14 +117,14 @@ Example: `Load 2C true` - Loads into Chapter 2, checkpoint C, with progression s
 | `Elevatorbounce` | Chapter 5 elevator bounce setup. |
 | `Voatskip` | Boat ventilation setup for Voat Skip. |
 
-### Cheats + Trainer Commands (speedrun-useful)
+## Cheats + Trainer Commands (speedrun-useful)
 
 Useful cheat commands for speedrunning.
 
 > [!NOTE]
 > The following commands requires the Cheats + Trainer mode to be enabled. This can be done via the on/off buttons in the Tweaks Scripts UI, or by entering `exec cheats`/`exec cheatsoff` into the console.
 
-#### Level Streaming
+### Level Streaming
 
 Enter `stat levels` in the console to see the level names for the current map.
 
@@ -136,14 +134,14 @@ Enter `stat levels` in the console to see the level names for the current map.
 | `OnlyLoadLevel <level name or "All">` | Loads a streaming level package (or all of them with "`All`") without making it visible. |
 | `StreamLevelOut <level name or "All">` | Unloads a streaming level package (or all of them with "`All`"). |
 
-#### Player And World Cheats
+### Player And World Cheats
 
 | Command | Description |
 | --- | --- |
 | `God` | Toggles "true" god mode for the player. |
 | `HarmlessBots` | Toggles bot shooting and melee capability. |
 
-#### Movement and Teleporting
+### Movement and Teleporting
 
 | Command | Description |
 | --- | --- |
@@ -152,19 +150,19 @@ Enter `stat levels` in the console to see the level names for the current map.
 | `CurrentLocation` | Prints current player location and rotation. |
 | `TpToSurface` | Teleports to the surface currently being looked at. |
 
-#### Rendering
+### Rendering
 
 | Command | Description |
 | --- | --- |
 | `Resolution <width> <height> <"windowed" (optional)>` | Sets screen resolution and properly adjusts UI scaling, with an optional windowed state. |
 | `MaxFPS <framerate>` | Sets max FPS; `0` removes the limiter. |
 
-### Cheats + Trainer Commands (generic)
+## Cheats + Trainer Commands (generic)
 
 > [!NOTE]
 > The following commands requires the Cheats + Trainer mode to be enabled. This can be done via the on/off buttons in the Tweaks Scripts UI, or by entering `exec cheats`/`exec cheatsoff` into the console.
 
-#### Built-in Help
+### Built-in Help
 
 | Command | Description |
 | --- | --- |
@@ -173,7 +171,7 @@ Enter `stat levels` in the console to see the level names for the current map.
 | `ListAllBots` | Prints bot spawn shortcuts. |
 | `DollyHelp` | Prints dolly camera command help. |
 
-#### Player And World Cheats
+### Player And World Cheats
 
 | Command | Description |
 | --- | --- |
@@ -186,7 +184,7 @@ Enter `stat levels` in the console to see the level names for the current map.
 | `Invisible` | Makes the player invisibile to bots. |
 | `Ammo` | Refills current weapon ammo. |
 
-#### Physics
+### Physics
 
 | Command | Description |
 | --- | --- |
@@ -199,7 +197,7 @@ Enter `stat levels` in the console to see the level names for the current map.
 | `GameSpeed <SpeedMultiplier>` | Sets global game speed multiplier. |
 | `FreezeFrame <delay>` | Freezes time and hides the crosshair after `delay` seconds. |
 
-#### Weapons
+### Weapons
 
 | Command | Description |
 | --- | --- |
@@ -221,7 +219,7 @@ Enter `stat levels` in the console to see the level names for the current map.
 | `SmokeGrenade` | Gives a smoke grenade. |
 | `FlashbangGrenade` | Gives a flashbang grenade. |
 
-#### Demo / Ghost
+### Demo / Ghost
 
 | Command | Description |
 | --- | --- |
@@ -234,7 +232,7 @@ Enter `stat levels` in the console to see the level names for the current map.
 | `RecordPlay` | Plays the recorded ghost. |
 | `RecordPlayStop` | Stops ghost playback. |
 
-#### Dolly Camera
+### Dolly Camera
 
 | Command | Description |
 | --- | --- |
