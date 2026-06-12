@@ -2,4 +2,4 @@ This wiki contains additional documentation for certain Mirror's Edge Tweaks fun
 
 ## Mirror's Edge Tweaks tabs
 
-* [Game Tweaks tab](https://github.com/softsoundd/MirrorsEdgeTweaks/wiki/Mirror's-Edge-Tweaks-%E2%80%90-Game-Tweaks-Tab)
+* [Game Tweaks tab](https://github.com/softsoundd/MirrorsEdgeTweaks/wiki/Game-Tweaks-tab)
