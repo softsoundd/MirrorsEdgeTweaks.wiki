@@ -1,4 +1,4 @@
-This wiki contains information for various Mirror's Edge Tweaks functionality and other related resources.
+This wiki contains additional documentation for certain Mirror's Edge Tweaks functionality and other related resources.
 
 ## Mirror's Edge Tweaks tabs
 
