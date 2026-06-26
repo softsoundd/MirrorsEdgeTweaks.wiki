@@ -40,6 +40,7 @@ Tweaks Scripts is a custom UnrealScript package that adds an assortment of addit
 | --- | --- |
 | `ToggleTimer` | Toggles LRT timer visibility. |
 | `ToggleSimpleTimer` | Toggles simple timer display, removes the "LRT" prefix and last chapter split. |
+| `ToggleSegment` | Toggles segment timer visibility. |
 | `ToggleSpeed` | Toggles speedometer display. |
 | `ToggleInput` | Toggles input overlay display. |
 | `ToggleTrainerHUD` | Toggles trainer HUD items. If the Cheats + Trainer mode is enabled, IGT and RTA checkpoint timer items additionally appear.|
