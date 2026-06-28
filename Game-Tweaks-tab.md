@@ -61,7 +61,7 @@ Tweaks Scripts is a custom UnrealScript package that adds an assortment of addit
 | `ModeTrainingPercent` | Switches/toggles Training% category mode. |
 | `ModeAllAchievements` | Switches/toggles All Achievements mode. |
 | `ModeAllMoveStates` | Switches/toggles All Move States mode. |
-| `ModeNoSaving` | Engages the game's saveless state, skipping each 1-second save file write operation. |
+| `ModeNoSaving` | Engages the game's saveless state, skipping each 1-second save file write operation. Note: A game restart is required to bring back the normal save state. |
 
 ### Speedrun Modifiers
 
