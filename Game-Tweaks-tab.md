@@ -16,6 +16,7 @@ You can install the native Unreal Engine 3 developer console to execute existing
 > - `Left`/`Right` keys set your text cursor position in the typing area. The `Home` key sets the cursor at the start, and the `End` key sets it at the end.
 > - `Scroll wheel` (or `Page Up`/`Page Down` keys) lets you scroll through the console window history. Doing this while holding `Left CTRL` will scroll by a greater amount.
 > - Entering the `cls` command clears the command history.
+> - `Left CTRL` + `TAB` opens a "mini" console at the bottom of the screen.
 > - Commands can be set to keybinds with `setbind <key> <command>`, e.g. `setbind n load elevatorbounce` (not permanent, only for the active game session).
 > - Commands are not case-sensitive.
 
