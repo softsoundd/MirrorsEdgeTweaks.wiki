@@ -9,7 +9,7 @@ You can install the native Unreal Engine 3 developer console to execute existing
 > * Spanish: ñ
 > * Italian: \ (backslash)
 >
-> There is also a bug in the version of Unreal Engine 3 that Mirror's Edge uses where uppercase `T` cannot be typed into the console.
+> There is also a bug in the version of Unreal Engine 3 that Mirror's Edge uses where uppercase `T` cannot be typed into the console. This is not an issue as commands are not case-sensitive.
 
 > [!TIP]
 > - `Enter` key processes the command.
@@ -20,7 +20,6 @@ You can install the native Unreal Engine 3 developer console to execute existing
 > - Entering the `cls` command clears the command history.
 > - `Left CTRL` + `TAB` opens a "mini" console at the bottom of the screen.
 > - Commands can be set to keybinds with `setbind <key> <command>`, e.g. `setbind n load elevatorbounce` (not permanent, only for the active game session).
-> - Commands are not case-sensitive.
 
 # Tweaks Scripts
 Tweaks Scripts is a custom UnrealScript package that adds an assortment of additional gameplay features, including Softimer (native in-game timer for speedrunners), cheats and trainer functionality, save file editing, and more. It is highly recommended to install the [developer console](#developer-console) to access the full range of features of Tweaks Scripts.
