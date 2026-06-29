@@ -8,6 +8,8 @@ You can install the native Unreal Engine 3 developer console to execute existing
 > * French: ù (% key)
 > * Spanish: ñ
 > * Italian: \ (backslash)
+>
+> There is also a bug in the version of Unreal Engine 3 that Mirror's Edge uses where uppercase `T` cannot be typed into the console.
 
 > [!TIP]
 > - `Enter` key processes the command.
