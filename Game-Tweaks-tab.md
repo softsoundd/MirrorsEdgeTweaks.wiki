@@ -1,5 +1,5 @@
 # Developer Console
-You can install the native Unreal Engine 3 developer console to execute existing commands and custom commands from the [Tweaks Scripts](#tweaks-scripts) classes.
+You can install the native Unreal Engine 3 developer console to execute existing commands, as well as [Tweaks Scripts](#tweaks-scripts) commands.
 
 > [!NOTE]
 > Unreal Engine 3 only supports the US keyboard layout, so keys such as tilde may be interpreted by a different key if you’re using another layout. Some common region mappings:
@@ -41,7 +41,8 @@ Tweaks Scripts is a custom UnrealScript package that adds an assortment of addit
 | Command | Description |
 | --- | --- |
 | `ToggleTimer` | Toggles LRT timer visibility. |
-| `ToggleSimpleTimer` | Toggles simple timer display, removes the "LRT" prefix and last chapter split. |
+| `ToggleSimpleTimer` | Toggles simple timer display which removes the "LRT" prefix from the timer, and shortens the prefixes for the last chapter split and segment timer rows. |
+| `ToggleSplit` | Toggles the last chapter split visibility. |
 | `ToggleSegment` | Toggles segment timer visibility. |
 | `ToggleSpeed` | Toggles speedometer display. |
 | `ToggleInput` | Toggles input overlay display. |
