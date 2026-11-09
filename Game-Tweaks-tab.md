@@ -53,7 +53,7 @@ Tweaks Scripts is a custom UnrealScript package that adds an assortment of addit
 | `ToggleCheckpointSplits` | Toggles checkpoint split display. |
 
 > [!NOTE]
-> If both splits options are enabled, they will be cycled between each other every 5 seconds.
+> As of Softimer 1.0.1, the following commands can also be triggered via the Softimer Menu. You can set up the bind for invoking this menu in Mirror's Edge Tweaks.
 
 ### Speedrun Modes / Categories
 
