@@ -108,6 +108,9 @@ Example: `Load 2C true` - Loads into Chapter 2, checkpoint C, with progression s
 | `8A`-`8E` | Chapter 8 checkpoints. |
 | `9A`-`9G` | Chapter 9 checkpoints. |
 
+> [!NOTE]
+> Soft checkpoints can also be loaded via the Softimer Menu.
+
 `Load` also accepts several special shortcuts:
 
 | Code | Target |
@@ -159,7 +162,6 @@ Enter `stat levels` in the console to see the level names for the current map.
 
 | Command | Description |
 | --- | --- |
-| `Resolution <width> <height> <"windowed" (optional)>` | Sets screen resolution and properly adjusts UI scaling, with an optional windowed state. |
 | `MaxFPS <framerate>` | Sets max FPS; `0` removes the limiter. |
 
 ## Cheats + Trainer Commands (generic)
